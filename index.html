@@ -264,6 +264,86 @@
     min-height: 12px;
   }
 
+  /* ---- BRAND ASSETS SECTION ---- */
+  .brand-assets {
+    margin: 0 60px 60px;
+    background: var(--forest);
+    color: var(--cream-lightest);
+    padding: 52px 56px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 40px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .brand-assets::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--copper);
+  }
+
+  .brand-assets-content { min-width: 0; }
+
+  .brand-assets-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--copper-light);
+    margin-bottom: 14px;
+  }
+
+  .brand-assets-title {
+    font-size: 26px;
+    font-weight: 300;
+    color: var(--cream-lightest);
+    line-height: 1.25;
+    margin-bottom: 14px;
+    letter-spacing: 0.01em;
+  }
+
+  .brand-assets-title strong { font-weight: 700; }
+  .brand-assets-title em {
+    font-style: italic;
+    color: var(--copper-light);
+    font-weight: 300;
+  }
+
+  .brand-assets-description {
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--cream-mid);
+    line-height: 1.7;
+    max-width: 480px;
+  }
+
+  .brand-assets-cta {
+    display: inline-block;
+    background: transparent;
+    color: var(--cream-lightest);
+    padding: 16px 32px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid var(--copper-light);
+    transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    white-space: nowrap;
+  }
+
+  .brand-assets-cta:hover {
+    background: var(--copper);
+    border-color: var(--copper);
+    color: var(--cream-lightest);
+  }
+
   /* ---- INSTRUCTIONS ---- */
   .instructions {
     background: var(--cream-light);
@@ -420,8 +500,9 @@
       padding-left: 100px;
       padding-right: 100px;
     }
-    .instructions {
-      margin: 0 100px;
+    .instructions, .brand-assets {
+      margin-left: 100px;
+      margin-right: 100px;
     }
   }
 
@@ -434,6 +515,14 @@
       margin: 0 28px;
       padding: 40px 32px;
     }
+    .brand-assets {
+      margin: 0 28px 60px;
+      padding: 40px 32px;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .brand-assets-cta { justify-self: start; }
+    .brand-assets-title { font-size: 22px; }
     .hero-title { font-size: 32px; }
     .presentation-card {
       grid-template-columns: 1fr;
@@ -576,6 +665,29 @@
       </div>
     </div>
 
+  </div>
+
+  <!-- BRAND ASSETS -->
+  <div class="brand-assets">
+    <div class="brand-assets-content">
+      <div class="brand-assets-eyebrow">
+        <span data-lang="en">Brand Assets</span>
+        <span data-lang="es">Recursos de Marca</span>
+      </div>
+      <h2 class="brand-assets-title">
+        <span data-lang="en">Avenue Homes <strong>Logo</strong> <em>Library</em></span>
+        <span data-lang="es">Biblioteca de <strong>Logos</strong> <em>Avenue Homes</em></span>
+      </h2>
+      <p class="brand-assets-description">
+        <span data-lang="en">Download the official Avenue Homes logo suite &mdash; primary, secondary, and monogram variations in full color, ivory, and charcoal. Use for signage, flyers, social media, and email signatures.</span>
+        <span data-lang="es">Descarga la suite oficial de logos de Avenue Homes &mdash; variaciones principal, secundaria y monograma en full color, marfil y carb&oacute;n. Utilizalos para se&ntilde;alizaci&oacute;n, volantes, redes sociales y firmas de correo electr&oacute;nico.</span>
+      </p>
+    </div>
+    <a href="https://workdrive.zohoexternal.com/external/72a432999c08864c3d4dd6a11b3a7f3e6207c2c132c3e3817b5724877beed45a?layout=list"
+       class="brand-assets-cta" target="_blank" rel="noopener">
+      <span data-lang="en">Download Logos</span>
+      <span data-lang="es">Descargar Logos</span>
+    </a>
   </div>
 
   <!-- INSTRUCTIONS -->
